@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Von der Idee zur Aktivität – KI als Werkzeug in der Materialentwicklung — Lese-Version</title>
+
+  <!-- Google Fonts (korrekt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+
+<body>
+  <div id="viewport">
+    <div id="stage" aria-label="Präsentation">
+
+
+
+      
+      <!-- Slide 1 -->
+      <section class="slide title active" data-title="Titel">
+        <div class="title-bg" role="img" aria-label="Titelhintergrund"></div>
+        <div class="title-overlay"></div>
+
+        <div class="title-content">
+          <div class="title-left">
+            <div class="preheading title-pre">Impuls · KI in der Hochschullehre</div>
+            <h1>
+              Von der Idee zur Aktivität —<br>
+              KI als Werkzeug in der Materialentwicklung
+            </h1>
+            <div class="tagline">
+              Am Beispiel von Kärtchenaktivitäten: Wie aus einer didaktischen Idee Varianten,
+              Materialien und fertige Lernumgebungen entstehen.
+            </div>
+          </div>
+          <div></div>
+        </div>
+
+        <div class="meta">
+          <div class="line"></div>
+          Henrike Allmendinger
+        </div>
+      </section>
+
+
+
+
+      <!-- Slide 2 -->
+
+
+<section class="slide" data-title="Beispielaktivität">
+
+  <div class="header-row">
+          <div>
+            <div class="preheading">Kärtchenaktivitäten</div>
+            <h2>Welche Karte passt nicht?</h2>
+          </div>
+        </div>
+  
+
+  <div class="ood-layout">
+
+    <!-- LINKS -->
+    <div class="ood-left">
+
+      <!-- Reihe 1 -->
+      <div class="ood-row">
+        <img src="images/OOD_T1A.png">
+        <img src="images/OOD_T1B.png">
+        <img src="images/OOD_T1C.png">
+
+        <span class="arrow">→</span>
+
+        <div class="dropzone"></div>
+      </div>
+
+      <!-- Reihe 2 -->
+      <div class="ood-row">
+        <img src="images/OOD_T2A.png">
+        <img src="images/OOD_T2B.png">
+        <img src="images/OOD_T2C.png">
+
+        <span class="arrow">→</span>
+
+        <div class="dropzone"></div>
+      </div>
+
+      <!-- Reihe 3 -->
+      <div class="ood-row">
+        <img src="images/OOD_T3A.png">
+        <img src="images/OOD_T3B.png">
+        <img src="images/OOD_T3C.png">
+
+        <span class="arrow">→</span>
+
+        <div class="dropzone"></div>
+      </div>
+
+    </div>
+
+
+    <!-- RECHTS -->
+
+  <div class="ood-right">
+
+  <div class="info-card clickable" onclick="openPopup('card_special')">
+    <h4>Was macht sie besonders?</h4>
+    <img src="images/insight_didactic.png">
+  </div>
+
+  <div class="info-card clickable" onclick="openPopup('formats')">
+    <h4>Welche Formate gibt es?</h4>
+    <img src="images/insight_formats.png">
+  </div>
+
+  <div class="info-card clickable" onclick="openPopup('card_challenge')">
+    <h4>Wo steckt die Arbeit?</h4>
+    <img src="images/insight_challenges.png">
+  </div>
+
+  <div class="info-card clickable" onclick="openPopup('card_ai')">
+    <h4>Wo kann KI helfen?</h4>
+    <img src="images/insight_ai.png">
+  </div>
+
+</div>
+
+
+
+</section>
+
+      <!-- Slide 3 -->
+      <section class="slide" data-title="Workflow">
+
+        <div class="header-row">
+          <div>
+            <div class="preheading">Workflow · am Beispiel der Kärtchenaktivitäten</div>
+            <h2>Von der Idee zur Aktivität</h2>
+          </div>
+          <div class="wf-legend" aria-label="Legende der Rollen">
+            <span class="lg lg-mine"><i></i>Mein Anteil</span>
+            <span class="lg lg-loop"><i></i>Dialog</span>
+            <span class="lg lg-ai"><i></i>KI</span>
+          </div>
+        </div>
+
+        <div class="wf-flow">
+
+          <div class="wf-card role-mine">
+            <div class="wf-card-top">
+              <span class="wf-pill-num">1</span>
+              <span class="wf-pill-tag">Ich</span>
+            </div>
+            <div class="wf-img"><img src="images/wf_step1.png" alt="Idee"></div>
+            <h3>Idee &amp; Lernziel</h3>
+            <p>Lernziel, fachlicher Kern, Denkbewegung.</p>
+            <div class="wf-aside">Auch vor KI mein Anteil.</div>
+          </div>
+
+          <div class="wf-card role-loop has-detail" data-detail="phase_systematik">
+            <div class="wf-card-top">
+              <span class="wf-pill-num">2</span>
+              <span class="wf-pill-tag">Dialog</span>
+            </div>
+            <div class="wf-img"><img src="images/wf_step2.png" alt="Systematik"></div>
+            <h3>Systematik entwickeln</h3>
+            <p>Welche Sortierformate passen zum Lernziel?</p>
+            <div class="wf-aside">Odd-One-Out: Impuls von KI.</div>
+            <button class="wf-detail-trigger" type="button" aria-label="Details zu Phase 2" title="Details (Taste D)">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="wf-card role-loop has-detail" data-detail="phase_karten">
+            <div class="wf-card-top">
+              <span class="wf-pill-num">3</span>
+              <span class="wf-pill-tag">Dialog</span>
+            </div>
+            <div class="wf-img"><img src="images/wf_step3.png" alt="Karten"></div>
+            <h3>Karten generieren</h3>
+            <p>KI in der Breite, ich kuratiere.</p>
+            <div class="wf-aside">Iteration wird billig.</div>
+            <button class="wf-detail-trigger" type="button" aria-label="Details zu Phase 3" title="Details (Taste D)">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="wf-card role-ai has-detail" data-detail="phase_aufbereitung">
+            <div class="wf-card-top">
+              <span class="wf-pill-num">4</span>
+              <span class="wf-pill-tag">KI</span>
+            </div>
+            <div class="wf-img"><img src="images/wf_step4.png" alt="Aufbereitung"></div>
+            <h3>Aufbereitung</h3>
+            <p>Karten-PNG, Whiteboards, Druck-PDFs.</p>
+            <div class="wf-aside">Standard überträgt sich.</div>
+            <button class="wf-detail-trigger" type="button" aria-label="Details zu Phase 4" title="Details (Taste D)">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="wf-card role-mine">
+            <div class="wf-card-top">
+              <span class="wf-pill-num">5</span>
+              <span class="wf-pill-tag">Ich</span>
+            </div>
+            <div class="wf-img"><img src="images/wf_step5.png" alt="Schliff"></div>
+            <h3>Schliff &amp; Einsatz</h3>
+            <p>Prüfen, präziser nachfragen.</p>
+            <div class="wf-aside">Mit jedem Schritt schärfer.</div>
+          </div>
+
+        </div>
+
+        <div class="footer-hint">
+          <b>Der Shift:</b> Aufbereitung wird Systematik, Auswahl, Schliff.
+        </div>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide" data-title="Ergebnis">
+        <div class="preheading">Ergebnis</div>
+        <h2>Was am Ende tatsächlich vorliegt</h2>
+
+        <div class="grid-3 mt-16 results-grid">
+          <!-- Whiteboards -->
+          <div class="card result-card clickable" onclick="openCarousel('whiteboards')" role="button" aria-label="Zoom-Whiteboards öffnen">
+            <div class="card-inner">
+              <h3>Zoom-Whiteboards</h3>
+
+              <div class="stack wb" aria-label="Whiteboard Vorschau">
+                <img src="images/wb_green_filled.png" alt="Whiteboard grün">
+                <img src="images/wb_blue_filled.png" alt="Whiteboard blau">
+                <img src="images/wb_yellow_filled.png" alt="Whiteboard gelb">
+              </div>
+
+              <p class="mt-12">
+                Digitale Arbeitsräume mit verschiebbaren Karten.
+              </p>
+            </div>
+          </div>
+
+          <!-- Single cards (nicht klickbar — Vorschau zeigt es ausreichend) -->
+          <div class="card result-card">
+            <div class="card-inner">
+              <h3>Kärtchen als Bilddateien</h3>
+
+              <div class="scatter" aria-label="Karten Vorschau">
+                <img src="images/card1.png" alt="Karte 1">
+                <img src="images/card2.png" alt="Karte 2">
+                <img src="images/card3.png" alt="Karte 3">
+                <img src="images/card4.png" alt="Karte 4">
+                <img src="images/card5.png" alt="Karte 5">
+                <img src="images/card6.png" alt="Karte 6">
+              </div>
+
+              <p class="mt-12">
+                Einzelkarten zum freien Anordnen — digital und analog.
+              </p>
+            </div>
+          </div>
+
+          <!-- PDFs -->
+          <div class="card result-card clickable" onclick="openCarousel('pdf')" role="button" aria-label="PDF-Druckmaterial öffnen">
+            <div class="card-inner">
+              <h3>PDF-Druckmaterial</h3>
+
+              <div class="stack pdf" aria-label="PDF Vorschau">
+                <img src="images/pdf1.png" alt="PDF 1">
+                <img src="images/pdf2.png" alt="PDF 2">
+                <img src="images/pdf3.png" alt="PDF 3">
+              </div>
+
+              <p class="mt-12">
+                Druckfertig für die analoge Durchführung.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5 — Einsatzfelder (vormals Slide 6) -->
+  <section class="slide" data-title="Einsatzfelder">
+  <div class="preheading">Weitere Einsatzfelder</div>
+  <h2>Wo ich KI darüber hinaus nutze</h2>
+
+  <div class="grid-3x2">
+    <!-- Obere Reihe: Inhalt (gold) -->
+    <div class="card clickable app-card app-card-content" onclick="openPopup('use_scripts')" role="button" aria-label="Skripte überarbeiten">
+      <div class="app-img">
+        <img src="images/skripte.png" alt="Skripte überarbeiten">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Text</div>
+        <div class="app-title">Skripte überarbeiten</div>
+      </div>
+    </div>
+
+    <div class="card clickable app-card app-card-content" onclick="openPopup('use_solutions')" role="button" aria-label="Musterlösungen">
+      <div class="app-img">
+        <img src="images/musterloesungen.png" alt="Musterlösungen">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Mathematik</div>
+        <div class="app-title">Musterlösungen</div>
+      </div>
+    </div>
+
+    <div class="card clickable app-card app-card-content" onclick="openPopup('use_formats')" role="button" aria-label="Aufgabenformate">
+      <div class="app-img">
+        <img src="images/aufgabenformate.png" alt="Aufgabenformate">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Didaktik</div>
+        <div class="app-title">Aufgabenformate</div>
+      </div>
+    </div>
+
+    <!-- Untere Reihe: Werkzeug (blau) -->
+    <div class="card clickable app-card app-card-process" onclick="openCarousel('use_images')" role="button" aria-label="Bilder generieren">
+      <div class="app-img">
+        <img src="images/bilder.png" alt="Bilder generieren">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Visualisierung</div>
+        <div class="app-title">Bilder generieren</div>
+      </div>
+    </div>
+
+    <div class="card clickable app-card app-card-process" onclick="openPopup('use_layouts')" role="button" aria-label="Layouts und Dokumente">
+      <div class="app-img">
+        <img src="images/praesentation.png" alt="Layouts und Dokumente">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Präsentation</div>
+        <div class="app-title">Layouts &amp; Dokumente</div>
+      </div>
+    </div>
+
+    <div class="card clickable app-card app-card-process" onclick="openPopup('use_automation')" role="button" aria-label="Automatisierung">
+      <div class="app-img">
+        <img src="images/moodle.png" alt="Automatisierung">
+      </div>
+      <div class="app-body">
+        <div class="app-label">Technik</div>
+        <div class="app-title">Automatisierung</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- Slide 7 -->
+      <section class="slide" data-title="KI-Vergleich">
+        <div class="preheading">Welche KI?</div>
+        <h2>Drei Werkzeuge im Vergleich</h2>
+
+        <div class="ai-cards">
+
+          <div class="ai-card ai-claude">
+            <div class="ai-head">
+              <div class="ai-logo"><img src="images/ai_claude.png" alt="Claude"></div>
+              <div class="ai-head-text">
+                <div class="ai-name">Claude</div>
+                <div class="ai-vendor">Anthropic</div>
+              </div>
+            </div>
+            <div class="ai-quote">„Mein Hauptwerkzeug für Material und Lektorat."</div>
+            <div class="ai-row ai-pro">
+              <span class="ai-mark">✓</span>
+              <span>Wenig Halluzinationen, Vorschau direkt sichtbar</span>
+            </div>
+            <div class="ai-row ai-con">
+              <span class="ai-mark">✗</span>
+              <span>Chat-Limit knapp, Bezahlversion teuer</span>
+            </div>
+            <div class="ai-tags">
+              <span>Skripte</span><span>LaTeX</span><span>HTML</span>
+            </div>
+          </div>
+
+          <div class="ai-card ai-gpt">
+            <div class="ai-head">
+              <div class="ai-logo"><img src="images/ai_chatgpt.png" alt="ChatGPT"></div>
+              <div class="ai-head-text">
+                <div class="ai-name">ChatGPT</div>
+                <div class="ai-vendor">OpenAI</div>
+              </div>
+            </div>
+            <div class="ai-quote">„Stark bei Bildern und wiederkehrenden Aufgaben."</div>
+            <div class="ai-row ai-pro">
+              <span class="ai-mark">✓</span>
+              <span>Beste Bildgenerierung, starkes Diktat, Custom GPTs verstetigen Prompts</span>
+            </div>
+            <div class="ai-row ai-con">
+              <span class="ai-mark">✗</span>
+              <span>Mehr Halluzinationen, keine Live-Vorschau</span>
+            </div>
+            <div class="ai-tags">
+              <span>Bilder</span><span>Python</span><span>Custom-Prompts</span>
+            </div>
+          </div>
+
+          <div class="ai-card ai-copilot">
+            <div class="ai-head">
+              <div class="ai-logo"><img src="images/ai_copilot.png" alt="Copilot"></div>
+              <div class="ai-head-text">
+                <div class="ai-name">Copilot</div>
+                <div class="ai-vendor">Microsoft</div>
+              </div>
+            </div>
+            <div class="ai-quote">„Über die PH zugänglich, gut für den Alltag."</div>
+            <div class="ai-row ai-pro">
+              <span class="ai-mark">✓</span>
+              <span>M365-Integration, GPT-5.5-Backend, kein Zusatz-Budget</span>
+            </div>
+            <div class="ai-row ai-con">
+              <span class="ai-mark">✗</span>
+              <span>Workflow weniger flüssig, HTML-Iteration weniger stabil</span>
+            </div>
+            <div class="ai-tags">
+              <span>Office</span><span>M365</span><span>Alltag</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="ai-compare-row">
+          <button class="ai-compare-btn" onclick="openPopup('ai_compare')" type="button">
+            <span class="ai-compare-icon">⊞</span>
+            <span>Alle KIs im Vergleich</span>
+            <span class="ai-compare-arrow">→</span>
+          </button>
+        </div>
+
+        <div class="footer-hint">
+          <b>Bei allen KIs muss man den richtigen Arbeitsmodus finden.</b> Ist der gefunden, sind die Ergebnisse stabil.
+        </div>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide" data-title="Take-away">
+        <div class="preheading">Take-away</div>
+        <h2>Was sich verschoben hat</h2>
+
+        <div class="two-col">
+          <div class="closing-card">
+            <p class="closing-pointe">
+              Vor KI ging meine Zeit in die Aufbereitung.
+              Mit KI geht sie in <em>Systematik</em>, <em>Auswahl</em> und <em>Schliff</em>.
+            </p>
+          </div>
+
+          <div class="hero-img" aria-label="Aquarell: sortiertes, fertiges Material auf dem Schreibtisch">
+            <img src="images/workflow_stage5.png" alt="Sortiertes Material, fertige Aktivität">
+          </div>
+        </div>
+
+        <div class="footer-hint reflect-foot">
+          <b>Das ist nicht weniger Arbeit.</b> Sie liegt nur anders.
+        </div>
+      </section>
+
+      <div id="gold-strip"></div>
+    </div>
+  </div>
+
+  <div id="popup-overlay">
+  <div id="popup-box">
+    <button id="popup-close">×</button>
+    <div id="popup-content"></div>
+  </div>
+</div>
+
+<!-- =========================
+     POPUP INHALTE
+========================= -->
+
+<div id="popup-card_special" class="popup-template">
+
+  <h3>Was macht sie besonders?</h3>
+
+  <div class="popup-row">
+
+    <div class="popup-flow">
+
+      <div class="popup-point">
+        <span class="popup-label">🧭</span>
+        <div>
+          <h4>Ordnen wird zum Lerngegenstand</h4>
+          <p>Sortieren ist hier nicht Mittel zum Zweck, sondern die zentrale Lernhandlung — die Studis arbeiten an den Beziehungen zwischen Objekten, nicht am Rechenweg.</p>
+          <p class="popup-tags">
+            <span>Strukturen erkennen</span>
+            <span>Kriterien entwickeln</span>
+            <span>Beziehungen sichtbar machen</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">💬</span>
+        <div>
+          <h4>Begründung statt Lösung</h4>
+          <p>Wer eine Karte einordnet, muss sagen warum — das macht stille Denkprozesse zum gemeinsamen Gespräch.</p>
+          <p class="popup-tags">
+            <span>Entscheidungen erklären</span>
+            <span>Argumente vergleichen</span>
+            <span>Diskussion ermöglichen</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">🔄</span>
+        <div>
+          <h4>Selbstregulation entsteht automatisch</h4>
+          <p>Weil sie ständig zwischen Vermutung, Prüfung und Korrektur wechseln, geraten metakognitive Schritte fast nebenbei in Bewegung.</p>
+          <p class="popup-tags">
+            <span>planen</span>
+            <span>prüfen</span>
+            <span>reflektieren</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="popup-image">
+      <img src="images/insight_didactic_q.png" alt="Didaktik">
+    </div>
+
+  </div>
+
+</div>
+
+
+<div id="popup-formats" class="popup-template">
+
+  <h3>Welche Formate gibt es?</h3>
+
+  <div class="popup-row">
+
+    <div class="popup-flow">
+
+      <div class="popup-point">
+        <span class="popup-label">🧩</span>
+        <div>
+          <h4>Grundformen</h4>
+          <p>Hinter den vielen Varianten stehen wenige Grundoperationen — fast jede Sortieraktivität lässt sich auf eine davon zurückführen.</p>
+          <p class="popup-tags">
+            <span>gruppieren</span>
+            <span>Reihen bilden</span>
+            <span>zuordnen</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">🔄</span>
+        <div>
+          <h4>Grad der Offenheit</h4>
+          <p>Wie eindeutig die Lösung vorgegeben ist, prägt den didaktischen Charakter — von eindeutiger Sortierung bis zu mehreren tragfähigen Lösungen.</p>
+          <p class="popup-tags">
+            <span>vorgegeben</span>
+            <span>offen</span>
+            <span>eindeutig</span>
+            <span>mehrdeutig</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">🧭</span>
+        <div>
+          <h4>Mögliche Varianten</h4>
+          <p>Aus diesen Bausteinen entstehen konkrete Aktivitätsformate, die sich für unterschiedliche Lernziele jeweils unterschiedlich gut eignen.</p>
+          <p class="popup-tags">
+            <span>Odd-One-Out</span>
+            <span>Venn-Diagramm</span>
+            <span>Tripel-Zuordnung</span>
+            <span>Suchkarten</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="popup-image">
+      <img src="images/insight_formats_q.png" alt="Formate">
+    </div>
+
+  </div>
+
+</div>
+
+
+<div id="popup-card_challenge" class="popup-template">
+
+  <h3>Wo steckt die Arbeit?</h3>
+
+  <div class="popup-row">
+
+    <div class="popup-flow">
+
+      <div class="popup-point">
+        <span class="popup-label">⚙️</span>
+        <div>
+          <h4>Format wählen</h4>
+          <p>Die erste Entscheidung trägt am weitesten: sie legt fest, welche Denkbewegung die Aktivität überhaupt ermöglicht.</p>
+          <p class="popup-tags">
+            <span>Ziel der Aufgabe</span>
+            <span>Gruppieren oder Reihenfolge</span>
+            <span>Offenheit</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">⚖️</span>
+        <div>
+          <h4>Kärtchen gestalten</h4>
+          <p>Hier liegt die didaktische Hauptarbeit — jede Karte muss inhaltlich durchdacht und in Beziehung zu den anderen austariert sein.</p>
+          <p class="popup-tags">
+            <span>Bandbreite</span>
+            <span>Grenzfälle</span>
+            <span>Stolpersteine</span>
+            <span>Distraktoren</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">✂️</span>
+        <div>
+          <h4>Material umsetzen</h4>
+          <p>Damit die Aktivität wirklich funktioniert, muss das Layout digital und gedruckt gleich gut tragen — und das geht nicht von selbst.</p>
+          <p class="popup-tags">
+            <span>Layout</span>
+            <span>digital</span>
+            <span>physisch</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="popup-image">
+      <img src="images/insight_challenges_q.png" alt="Challenges">
+    </div>
+
+  </div>
+
+</div>
+
+
+<div id="popup-card_ai" class="popup-template">
+
+  <h3>Wo kann KI helfen?</h3>
+
+  <div class="popup-row">
+
+    <div class="popup-flow">
+
+      <div class="popup-point">
+        <span class="popup-label">⚡</span>
+        <div>
+          <h4>Varianten erzeugen</h4>
+          <p>KI liefert in Sekunden Vielfalt — mein Anteil verschiebt sich vom Erfinden zum Auswählen und Schärfen.</p>
+          <p class="popup-tags">
+            <span>Fälle generieren</span>
+            <span>Formate vorschlagen</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">🔍</span>
+        <div>
+          <h4>Prüfen und iterieren</h4>
+          <p>Ich kann mit der KI ein Set systematisch durchgehen und gezielt nach Lücken, Grenzfällen oder Stolpersteinen fragen.</p>
+          <p class="popup-tags">
+            <span>Vollständigkeit prüfen</span>
+            <span>Grenzfälle suchen</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="popup-point">
+        <span class="popup-label">🛠️</span>
+        <div>
+          <h4>Material produzieren</h4>
+          <p>Sobald die Inhalte stehen, übernimmt die KI die technische Aufbereitung: Karten, Whiteboards und Druckvorlagen entstehen parametrisch aus einer Quelle.</p>
+          <p class="popup-tags">
+            <span>Karten-PNGs</span>
+            <span>PDF</span>
+            <span>Whiteboard</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="popup-image">
+      <img src="images/insight_ai_q.png" alt="AI">
+    </div>
+
+  </div>
+
+</div>
+
+
+<div id="carousel-whiteboards" class="carousel-template">
+  <img src="images/wb_green_filled.png">
+  <img src="images/wb_blue_filled.png">
+  <img src="images/wb_yellow_filled.png">
+</div>
+
+<div id="carousel-pdf" class="carousel-template">
+  <img src="images/pdf1.png">
+  <img src="images/pdf2.png">
+  <img src="images/pdf3.png">
+  <img src="images/pdf4.png">
+</div>
+
+<div id="popup-pdf" class="popup-template">
+  <h3>PDF Materialien</h3>
+</div>
+
+
+<!-- ===========================================
+     POPUPS FOLIE 3 — WORKFLOW-PHASEN
+     Optional aufrufbar via Detail-Pille im fokussierten
+     Spotlight-Zustand oder Taste D auf der Karte.
+     =========================================== -->
+
+<div id="popup-phase_systematik" class="popup-template">
+  <h3>Phase 2 · Systematik entwickeln</h3>
+  <div class="cards-popup-sub">Welche Sortierformate passen zum Lernziel?</div>
+
+  <div class="popup-flow popup-flow-content">
+    <div class="popup-point">
+      <span class="popup-label">🧭</span>
+      <div>
+        <h4>Wie ich auf die Systematik kam</h4>
+        <p>Statt sofort einen Prompt wie „Bau mir eine Aktivität zum Thema X" abzuschicken, hatte ich zuerst eine eigene Vorstellung davon, was meine Studis lernen sollten — Strukturen erkennen, Klassifikationen begründen, ohne zu rechnen. Mit dieser Vorstellung im Kopf war meine Frage an die KI nicht „Was soll ich machen?", sondern „Welche Formate gibt es, in denen Studierende ohne zu rechnen über mathematische Objekte reflektieren können?".</p>
+        <p>Im Dialog ist eine kleine Systematik entstanden: Odd-One-Out, Venn-Diagramm, Tripel-Zuordnung, Suchkarten, Eignungscheck. Diese Investition in die Meta-Ebene hat sich auf alle weiteren Aktivitäten ausgezahlt — eine Stunde Format-Systematik spart später viele Stunden Einzelfall.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">💬</span>
+      <div>
+        <h4>KI-Beitrag</h4>
+        <p>Die KI hat mir das Repertoire schneller erschlossen, als ich es allein zusammengestellt hätte. Sie hat Beispiele genannt, Vor- und Nachteile abgewogen, Kombinationen vorgeschlagen. Was wirklich half: dass ich mit ihr im Dialog meine eigenen Gedanken klarer fassen konnte. Manche Formate, die sie nannte, habe ich verworfen, weil sie nicht zu meinem Lernziel passten — aber genau dieses Verwerfen hat mir geholfen zu verstehen, was mein Lernziel eigentlich war.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">✏️</span>
+      <div>
+        <h4>Was sie nicht tat</h4>
+        <p>Die Systematik selbst vorgeben. Die KI hatte keinen Zugriff auf den konkreten Studierendenkontext — kleine Seminargruppe, fachlicher Vorlauf, didaktische Vorgeschichte — und auch keine eigene didaktische Position. Das blieb meine Sache: was lernen meine Studis daran? Welches Format trägt nicht nur das eine Lernziel, sondern lässt sich auch in späteren Stationen wiederverwenden?</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-content">
+    <b>Dialog als Strukturhilfe.</b> Die KI denkt nicht für mich, aber sie macht mein Denken sichtbar.
+  </div>
+</div>
+
+<div id="popup-phase_karten" class="popup-template">
+  <h3>Phase 3 · Karten generieren</h3>
+  <div class="cards-popup-sub">KI in der Breite, ich kuratiere.</div>
+
+  <div class="popup-flow popup-flow-content">
+    <div class="popup-point">
+      <span class="popup-label">⚡</span>
+      <div>
+        <h4>Was die KI gut kann</h4>
+        <p>Vielfalt in Sekunden ist der wichtigste Hebel. Wenn ich für eine Aktivität dreißig oder vierzig Karten brauche — manche eindeutig, manche knifflig, manche auf den ersten Blick ähnlich, aber mit subtilen Unterschieden — dann ist das in Handarbeit ein mehrtägiges Vorhaben. Mit KI bekomme ich Vorschläge in Sekunden. Mein Anteil verschiebt sich vom Erfinden zum Auswählen und Schärfen.</p>
+        <p>Was die KI besonders gut kann: Kontrastpaare bilden — Karten, die strukturell sehr ähnlich aussehen, aber an einer entscheidenden Stelle unterschiedlich sind. Genau das, was Sortieraktivitäten brauchen. Dazu konzeptionell wertvoll: bewusst „falsche" Karten als Lernanlässe — Distraktoren, Fallen, Karten ohne passende Lösung. Ohne KI wäre das aufwändig, weil man sich solche Stolpersteine eigens ausdenken müsste.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">🔍</span>
+      <div>
+        <h4>Wo man aufpassen muss</h4>
+        <p>Mathematische Korrektheit ist die wichtigste Baustelle. Die KI produziert Plausibles, nicht immer Richtiges. Eine Karte sieht aus wie eine schöne Beispielaufgabe, ist bei genauerem Hinsehen aber gar nicht das, was sie zu sein vorgibt. Manchmal ist eine Lösung falsch. Manchmal ist ein Spezialfall behauptet, aber nicht erfüllt. Hier bleibt nichts unkuratiert — jede Karte muss durch meine fachliche Prüfung.</p>
+        <p>Das ist auch der Grund, warum ich diesen Workflow nur dort empfehlen würde, wo das fachliche Urteil zuverlässig ist. Die Risiken werden sonst unsichtbar. Eine zweite Baustelle ist die Niveau-Kalibrierung: KI greift gerne zu Standard-Beispielen, die für Lehramts- oder Nicht-Hauptfach-Studierende oft zu abstrakt oder zu lehrbuchhaft sind. Hier muss man explizit nachsteuern.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">🎯</span>
+      <div>
+        <h4>Was beim Prompten zählt</h4>
+        <p>Explizit sein — das ist der Unterschied zwischen brauchbaren und unbrauchbaren Ergebnissen. Es reicht nicht zu sagen „Bau mir Karten zum Thema X". Ich muss sagen, welche Spezialfälle ich brauche, welche Schwierigkeitsstufe, welches Lösungsformat, welche Notation, ob die Karten neutral oder kategorienspezifisch sein sollen.</p>
+        <p>Was nicht spezifiziert ist, wird interpretiert — und meistens nicht in die Richtung, die ich brauche. Diese Disziplin habe ich erst über mehrere Iterationen gelernt: bei den ersten Karten habe ich zu oft korrigiert, was ich vorher hätte vorgeben können.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-content">
+    <b>Prompt-Disziplin lohnt sich.</b> Je präziser die Vorgabe, desto kuratierbarer das Ergebnis.
+  </div>
+</div>
+
+<div id="popup-phase_aufbereitung" class="popup-template">
+  <h3>Phase 4 · Aufbereitung</h3>
+  <div class="cards-popup-sub">Karten-PNG, Whiteboards, Druck-PDFs.</div>
+
+  <div class="popup-flow popup-flow-process">
+    <div class="popup-point">
+      <span class="popup-label">⚙️</span>
+      <div>
+        <h4>Was sich bewährt hat</h4>
+        <p>Die wichtigste Layout-Erkenntnis war, nicht über visuelle Bearbeitung zu gehen, sondern über Code. Konkret: matplotlib für die einzelnen Karten, HTML für die Whiteboards, LaTeX für die Druck-PDFs. Visuelle KI-Bildgenerierung war für solche Karten nicht stabil genug — die KI optimiert dort nach anderen Kriterien (Ästhetik, Variation), als ich für strukturiertes Lernmaterial brauche.</p>
+        <p>Mit Code kann ich exakte Vorgaben machen: Schriftgröße, Border-Radius, Padding, Farbe. Was wie ein Umweg klingt, war am Ende der schnellere Weg, weil das Ergebnis vom ersten Render an in einer kontrollierten Form vorlag.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">📐</span>
+      <div>
+        <h4>Wo man genau sein muss</h4>
+        <p>Hier passieren die kniffligsten Fehler — und sie passieren oft, ohne dass sie auf den ersten Blick auffallen. Beispiel: Ich hatte Karten für eine Sortier-Aktivität gebaut, in der die Studierenden die Objekte in mehrere Gruppen einsortieren sollten. Die KI hat dann bei der Generierung der einzelnen Kärtchen-Bilder die Karten je nach Gruppe in unterschiedlichen Hintergrundfarben gerendert — eine Karte aus Gruppe 1 in blau, aus Gruppe 2 in rosa, aus Gruppe 3 in grün.</p>
+        <p>Das war optisch hübsch, didaktisch aber katastrophal: die Lösung war direkt auf den Karten ablesbar. Die Studis hätten sortiert nach Farbe, nicht nach Eigenschaft. Solche Fälle muss man bewusst aussteuern. KI optimiert oft für Klarheit — und Klarheit ist nicht immer das, was beim Lernen helfen soll. Lehre ist keine Hilfsbereitschaft, sie ist Arbeit am Verstehen.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">🔁</span>
+      <div>
+        <h4>Der Hebel</h4>
+        <p>Globaländerungen sind der eigentliche Gewinn. Wenn alle Karten parametrisch erzeugt werden, ist eine globale Änderung — anderes Layout, andere Schrift, andere Farbpalette — eine Zeile im Code. Mit visueller Bearbeitung wäre das eine Karte-für-Karte-Operation, bei dreißig Karten ein halber Tag Klick-Arbeit.</p>
+        <p>Ich habe das Layout meiner Whiteboards in der Entwicklung etwa siebzehnmal überarbeitet — nicht aus Unentschlossenheit, sondern weil mit jedem Render neue Detailfragen sichtbar wurden. Was Iteration normalerweise so frustrierend macht — die Wiederholungsarbeit — fällt mit Code-Generierung weg. Iteration wird zur normalen Arbeitsweise statt zum Sonderfall.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-process">
+    <b>Standard überträgt sich.</b> Layout-Investition zahlt sich erst über mehrere Materialien aus.
+  </div>
+</div>
+
+<!-- KI-Vergleich (Slide 6) -->
+
+<div id="popup-ai_compare" class="popup-template">
+  <h3>Alle KIs im Vergleich</h3>
+  <div class="cards-popup-sub">Sieben Kriterien aus meiner praktischen Arbeit</div>
+
+  <table class="ai-table">
+    <thead>
+      <tr>
+        <th class="ai-table-corner"></th>
+        <th class="ai-table-head ai-th-claude">
+          <div class="ai-th-logo"><img src="images/ai_claude.png" alt=""></div>
+          <div class="ai-th-name">Claude</div>
+        </th>
+        <th class="ai-table-head ai-th-gpt">
+          <div class="ai-th-logo"><img src="images/ai_chatgpt.png" alt=""></div>
+          <div class="ai-th-name">ChatGPT</div>
+        </th>
+        <th class="ai-table-head ai-th-copilot">
+          <div class="ai-th-logo"><img src="images/ai_copilot.png" alt=""></div>
+          <div class="ai-th-name">Copilot</div>
+        </th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <!-- INHALT -->
+      <tr class="ai-cluster-row">
+        <td colspan="4"><span class="ai-cluster-label">Inhalt</span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Lange Dokumente</div>
+          <div class="ai-row-sub">Skripte, Lektorate, Generierung</div>
+        </td>
+        <td class="ai-cell"><span class="dot dot-claude full"></span></td>
+        <td class="ai-cell"><span class="dot empty"></span></td>
+        <td class="ai-cell"><span class="dot empty"></span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Code</div>
+          <div class="ai-row-sub">HTML, Python, LaTeX</div>
+        </td>
+        <td class="ai-cell"><span class="dot dot-claude full"></span></td>
+        <td class="ai-cell"><span class="dot dot-gpt full"></span></td>
+        <td class="ai-cell"><span class="dot dot-copilot full"></span></td>
+      </tr>
+
+      <!-- OUTPUT -->
+      <tr class="ai-cluster-row">
+        <td colspan="4"><span class="ai-cluster-label">Output</span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Workflow &amp; Vorschau</div>
+          <div class="ai-row-sub">Iterativ ohne Bruch</div>
+        </td>
+        <td class="ai-cell"><span class="dot dot-claude full"></span></td>
+        <td class="ai-cell"><span class="dot weak"></span></td>
+        <td class="ai-cell"><span class="dot weak"></span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Word &amp; PowerPoint</div>
+          <div class="ai-row-sub">Fast einsatzbereite Dokumente</div>
+        </td>
+        <td class="ai-cell"><span class="dot dot-claude full"></span></td>
+        <td class="ai-cell"><span class="dot weak"></span></td>
+        <td class="ai-cell"><span class="dot dot-copilot full"></span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Bilder</div>
+          <div class="ai-row-sub">Bildgenerierung</div>
+        </td>
+        <td class="ai-cell"><span class="dot none">—</span></td>
+        <td class="ai-cell"><span class="dot dot-gpt full"></span></td>
+        <td class="ai-cell"><span class="dot dot-copilot full"></span></td>
+      </tr>
+
+      <!-- ZUGANG -->
+      <tr class="ai-cluster-row">
+        <td colspan="4"><span class="ai-cluster-label">Zugang</span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Diktieren</div>
+          <div class="ai-row-sub">Spracheingabe</div>
+        </td>
+        <td class="ai-cell"><span class="dot none">—</span></td>
+        <td class="ai-cell"><span class="dot dot-gpt full"></span></td>
+        <td class="ai-cell"><span class="dot empty"></span></td>
+      </tr>
+      <tr>
+        <td class="ai-row-label">
+          <div class="ai-row-title">Kosten &amp; Verfügbarkeit</div>
+          <div class="ai-row-sub">Bezahlversion, Zugang</div>
+        </td>
+        <td class="ai-cell"><span class="dot weak"></span></td>
+        <td class="ai-cell"><span class="dot empty"></span></td>
+        <td class="ai-cell"><span class="dot dot-copilot full"></span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="ai-table-legend">
+    <span class="legend-item"><span class="dot dot-claude full"></span> Stärke</span>
+    <span class="legend-item"><span class="dot empty"></span> solide</span>
+    <span class="legend-item"><span class="dot weak"></span> Schwäche</span>
+    <span class="legend-item"><span class="dot none">—</span> nicht möglich</span>
+  </div>
+
+  <div class="ai-popup-official">
+    <span class="ai-popup-official-label">Hinweis</span>
+    Copilot-Bewertungen aus ersten Erfahrungen — Claude und ChatGPT seit Monaten im Einsatz.
+  </div>
+</div>
+
+<!-- ===========================================
+     POPUPS FOLIE 6 — WEITERE EINSATZFELDER
+     IDs müssen mit onclick='openPopup(...)' bzw.
+     'openCarousel(...)' auf Folie 6 übereinstimmen.
+     =========================================== -->
+
+<!-- Carousel: Bilder generieren -->
+<div id="carousel-use_images" class="carousel-template">
+  <img src="images/lecture_komplex.png" alt="Komplexe Zahlen">
+  <img src="images/lecture_stochastik.png" alt="Stochastik">
+  <img src="images/lecture_dgl.png" alt="Differentialgleichungen">
+  <img src="images/lecture_geometrie.png" alt="Geometrie">
+  <img src="images/lecture_algebra.png" alt="Algebra">
+</div>
+
+<!-- Skripte überarbeiten -->
+<div id="popup-use_scripts" class="popup-template">
+  <h3>Skripte überarbeiten</h3>
+  <div class="cards-popup-sub">Lektorat über lange Strecken — Fehler finden, Formulierungen schärfen, Konsistenz prüfen.</div>
+
+  <div class="popup-flow popup-flow-content">
+    <div class="popup-point">
+      <span class="popup-label">📄</span>
+      <div>
+        <h4>LaTeX-Skripte für Vorlesungen</h4>
+        <p>Direkt im Quellcode zu arbeiten ist effizienter als der Umweg über das gerenderte PDF. Strukturkommandos, Querverweise und Formelnotation bleiben sauber, weil die KI das Markup versteht und nicht nur den Klartext. Bei langen Skripten lassen sich auch Konsistenzfehler aufspüren, die über mehrere Kapitel hinweg verteilt sind.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">📝</span>
+      <div>
+        <h4>Auch Word möglich</h4>
+        <p>Für Word-Dokumente funktioniert die Track-Changes-Schnittstelle in Claude solide — die Änderungen sind nachvollziehbar, nicht nur das Endprodukt. So kann ich gezielt entscheiden, welche Vorschläge ich übernehme. Das ist wichtig, weil KI-Lektorat oft auch Stil-Eingriffe macht, die ich nicht alle haben will.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">💡</span>
+      <div>
+        <h4>Inhaltliche Vorschläge, nicht nur Sprache</h4>
+        <p>Was über reines Korrektorat hinausgeht: Logiklücken, fehlende Beispiele, ungeschickte Reihenfolgen — über lange Texte hinweg sichtbar zu machen. Eine KI, die ein dreißigseitiges Skript am Stück liest, kann Brüche in der Argumentation erkennen, die mir beim Schreiben entgangen sind.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-content">
+    <b>Voraussetzung:</b> stabile Konzentration über lange Texte. Nicht jede KI hält das durch.
+  </div>
+</div>
+
+<!-- Musterlösungen -->
+<div id="popup-use_solutions" class="popup-template">
+  <h3>Musterlösungen</h3>
+  <div class="cards-popup-sub">Kurze Lösungen zu ausführlichen Lösungen mit Lerncharakter ausbauen.</div>
+
+  <div class="popup-flow popup-flow-content">
+    <div class="popup-point">
+      <span class="popup-label">🪜</span>
+      <div>
+        <h4>Schrittweise Lösungswege</h4>
+        <p>Eine kurze Lösung („Ergebnis: X") wird zur ausführlichen Lösung mit Lerncharakter — jeder Zwischenschritt sichtbar, mit kurzer Begründung, warum dieser Schritt jetzt sinnvoll ist. Das ist besonders wertvoll für Studis, die nicht beim Vortrag waren oder die nochmal in Ruhe nachvollziehen wollen, woher ein Schritt kommt.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">🎯</span>
+      <div>
+        <h4>Tipps vor der Vollösung</h4>
+        <p>Statt direkt die Vollösung zu zeigen, lasse ich die KI gestaffelte Tipps erzeugen: erst ein leiser Hinweis, dann eine konkretere Idee, dann der erste Schritt, am Ende die Vollösung. So können Studis erst selbst probieren, bevor sie das Ergebnis sehen — und nur so viel Hilfe nehmen, wie sie wirklich brauchen.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">📐</span>
+      <div>
+        <h4>Nach festen Regeln gestaltbar</h4>
+        <p>Stil, Länge, Notation — einmal festgelegt, in vielen Lösungen wiederverwendbar. Wenn ich für ein Skript zwanzig Lösungen ähnlicher Struktur brauche, ist das nach der ersten Lösung eine vergleichsweise schnelle Arbeit. Die Konsistenz, die das Skript braucht, kommt dann von selbst.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-content">
+    <b>Immer mit Überprüfung.</b> Spart Zeit besonders dort, wo viele Lösungen sich strukturell ähneln.
+  </div>
+</div>
+
+<!-- Aufgabenformate (zwei Werkstätten als Konzeptebene) -->
+<div id="popup-use_formats" class="popup-template">
+  <h3>Aufgabenformate</h3>
+  <div class="cards-popup-sub">Aufgaben nicht neu erfinden, sondern neu denken.</div>
+
+  <div class="werkstaetten-grid">
+    <div class="werkstatt-card">
+      <div class="werkstatt-icon">🧩</div>
+      <div class="werkstatt-name">Sortierwerkstatt</div>
+      <div class="werkstatt-meta">gezeigt</div>
+      <div class="werkstatt-body">
+        Karten ordnen, gruppieren, abgrenzen — Begriffe und Zusammenhänge sichtbar machen. Studis sortieren ohne zu rechnen, müssen aber begründen, warum sie so sortiert haben. Das erzwingt mathematisches Sprechen und macht Fehlvorstellungen sichtbar, bevor sie in der Prüfung auffallen.
+      </div>
+    </div>
+
+    <div class="werkstatt-card werkstatt-card-new">
+      <div class="werkstatt-icon">🛠️</div>
+      <div class="werkstatt-name">Strategiewerkstatt</div>
+      <div class="werkstatt-meta">neu</div>
+      <div class="werkstatt-body">
+        Vorgehensweisen vergleichen, kombinieren, schärfen — der Lösungsweg selbst wird zum Lerngegenstand. Statt eine Aufgabe „richtig" zu lösen, geht es darum zu verstehen, welcher Weg in welcher Situation trägt — und welcher nicht. Format ist gerade in Entwicklung.
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-content">
+    <b>Iteration ist billig geworden.</b> Das öffnet Aufgabenformate, die früher den Aufwand nicht gerechtfertigt hätten.
+  </div>
+</div>
+
+<!-- Bilder generieren — Slider-Hinweis (das Carousel öffnet direkt) -->
+<!-- Hinweis: Karte ruft openCarousel('use_images') auf, nutzt #carousel-use_images oben. -->
+
+<!-- Layouts & Dokumente -->
+<div id="popup-use_layouts" class="popup-template">
+  <h3>Layouts &amp; Dokumente</h3>
+  <div class="cards-popup-sub">Materialgestaltung über Code — HTML und LaTeX als Output.</div>
+
+  <div class="popup-flow popup-flow-process">
+    <div class="popup-point">
+      <span class="popup-label">🌐</span>
+      <div>
+        <h4>HTML</h4>
+        <p>Vorträge wie diese Präsentation laufen über HTML — das hat den Vorteil, dass globale Änderungen (Farbpalette, Schriftgrößen, Layout-Logik) eine Code-Änderung sind und nicht eine Folie-für-Folie-Operation. Auch interaktive Inhalte für Moodle, etwa Reflexionsanimationen oder kleine Erkundungs-Werkzeuge, lassen sich so unkompliziert bauen.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">📐</span>
+      <div>
+        <h4>LaTeX</h4>
+        <p>Für gedruckte Materialien, vor allem für Aufgabensammlungen mit einheitlichem Layout, ist LaTeX immer noch unschlagbar. Custom Commands halten die Notation konsistent, automatische Numerierung und Querverweise erlauben es, eine 60-seitige Aufgabensammlung als ein zusammenhängendes Dokument zu pflegen — nicht als einen Stapel einzelner Word-Dateien.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">⚙️</span>
+      <div>
+        <h4>Pipeline-Beispiel</h4>
+        <p>Ein konkretes Beispiel: PDFs aller Studi-Abgaben werden in einem Rutsch zu einer einheitlichen LaTeX-Aufgabensammlung verarbeitet. Was vorher manuelle Copy-Paste-Arbeit war, ist mit einer Python-Pipeline und einem KI-Prompt zur Strukturextraktion eine Sache von Minuten, nicht Stunden.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-process">
+    <b>Globale Änderungen bleiben billig.</b> Layout, Schrift, Numerierung — alles an einer Stelle.
+  </div>
+</div>
+
+<!-- Automatisierung -->
+<div id="popup-use_automation" class="popup-template">
+  <h3>Automatisierung</h3>
+  <div class="cards-popup-sub">Wiederkehrende Arbeitsschritte über Python-Pipelines.</div>
+
+  <div class="popup-flow popup-flow-process">
+    <div class="popup-point">
+      <span class="popup-label">🧪</span>
+      <div>
+        <h4>Moodle-Tests aus Fragenpools</h4>
+        <p>XML-Erzeugung mit kontrollierter Variation: ein Aufgaben-Template, eine Liste von Parametern, am Ende ein Pool aus zwanzig oder fünfzig Aufgabenvarianten — alle mit gleicher Schwierigkeit, aber unterschiedlichen Zahlen, sodass jede:r Studi seine eigene Variante bekommt. Plagiats-resistent ohne Mehraufwand bei der Erstellung.</p>
+      </div>
+    </div>
+    <div class="popup-point">
+      <span class="popup-label">📑</span>
+      <div>
+        <h4>Prüfungs-Workflow</h4>
+        <p>Eine Python-Pipeline rund um die handschriftliche Klausurkorrektur — vor und nach dem Korrigieren selbst. Vorher wird der Sammelscan aller Klausuren aufgabenweise zerlegt, sodass alle Studi-Antworten zur gleichen Aufgabe nebeneinander liegen — gut sortier- und konsistent korrigierbar. Hinterher entstehen aus den korrigierten Aufgaben-PDFs automatisch personalisierte Rückmeldungen mit der Punkteverteilung und XML-Dateien für eine Moodle-Einsichten. Die Logist selbst ist dadurch extrem vereinfacht.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="popup-foot popup-foot-process">
+    <b>Gemeinsame Logik:</b> einmal bauen, oft nutzen. Die Investition zahlt sich erst über mehrere Semester aus.
+  </div>
+</div>
+
+
+<script src="js/app.js"></script>
+  
+
+<style>
+  /* ============================================================
+     LESE-VERSION ANPASSUNGEN
+     Phase-Karten 2/3/4 zeigen den Pfeil-Kreis dauerhaft
+     (statt nur im Spotlight-Zustand). Die Spotlight-Logik wird
+     im JS unten deaktiviert.
+  ============================================================ */
+  .wf-card.has-detail .wf-detail-trigger{
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    transform: scale(1) !important;
+  }
+  /* Spotlight-Klassen werden gar nicht mehr gesetzt — keine
+     anders-aussehenden Karten mehr. */
+  .wf-flow.has-focus .wf-card{ opacity: 1 !important; filter: none !important; }
+  .wf-flow.has-focus .wf-card.is-focused{ transform: none !important; box-shadow: none !important; z-index: auto !important; }
+
+  /* Größere Popups in der Lese-Version, weil die Texte länger sind */
+  #popup-content{
+    max-width: min(800px, 92vw);
+    max-height: 88vh;
+  }
+  /* Lese-Version: Popup-points dürfen mehrere Absätze haben */
+  .popup-point p + p{
+    margin-top: 8px;
+  }
+
+  /* Werkstatt-Karten in der Lese-Version: mehr Body-Text Platz */
+  .werkstatt-body{
+    font-size: 13px;
+    line-height: 1.55;
+  }
+</style>
+
+<script>
+  // Lese-Version: Spotlight-Animation auf Folie 3 deaktivieren.
+  // Die Karten 2/3/4 sind direkt klickbar und öffnen ihr Popup,
+  // ohne dass vorher der Spotlight aktiviert wird.
+  document.addEventListener('DOMContentLoaded', () => {
+    const cards = document.querySelectorAll('.wf-card.has-detail');
+    cards.forEach(card => {
+      const detailKey = card.getAttribute('data-detail');
+      // Hauptklick auf Karte: Popup öffnen
+      card.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (typeof window.openPopup === 'function' && detailKey){
+          window.openPopup(detailKey);
+        }
+      }, true);  // capture: greift vor dem Spotlight-Handler
+    });
+
+    // Klicks auf nicht-Detail-Karten bleiben wirkungslos (kein Spotlight mehr).
+    const otherCards = document.querySelectorAll('.wf-card:not(.has-detail)');
+    otherCards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        e.stopPropagation();
+      }, true);
+    });
+  });
+</script>
+</body>
+</html>
